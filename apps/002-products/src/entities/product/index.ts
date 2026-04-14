@@ -1,1 +1,0 @@
-export {useProductStore} from "./model/products.store";
