@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+head,
+body {
+  font-size: 16px;
+  font-family: Helvetica, sans-serif;
+}
+
+main {
+  display: grid;
+  gap: 1rem;
+  max-width: 360px;
+  margin: auto;
+}
+
+h1,
+h3 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 24px;
+}
+
+h3 {
+  font-size: 20px;
+}
+
+form {
+  display: grid;
+  gap: 1rem;
+}
+
+input {
+  padding: 0.5rem;
+}
+
+button {
+  cursor: pointer;
+}
+
+ul {}
+
+li {
+  padding: 0.5rem 0.5rem;
+  list-style: none;
+  cursor: pointer;
+}
+
+li:hover {
+  background-color: gray;
+  color: white;
+}
